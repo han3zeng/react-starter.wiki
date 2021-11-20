@@ -11,3 +11,12 @@
       * minificatio
    * [ref](https://www.npmjs.com/package/babel-plugin-styled-components)
 
+
+## webpack.config
+* With build-in [Asset Modules](https://webpack.js.org/guides/asset-modules/) you don't have to specify loader.
+```js
+{
+        test: /\.(png|svg|jpg|jpeg|gif)$/i,
+        type: 'asset/resource',
+      },
+```
