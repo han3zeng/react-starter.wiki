@@ -20,3 +20,6 @@
         type: 'asset/resource',
       },
 ```
+
+* output.clean
+   * clean dist folder in each rebuild
