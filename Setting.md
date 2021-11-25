@@ -26,3 +26,25 @@
 
 * output.clean
    * clean dist folder in each rebuild
+
+
+* optimization
+  * runtimeChunk: 'single'
+    * Extract runtime from main bundle so that you can cache it
+
+
+```js
+optimization: {
+    runtimeChunk: 'single',
+    splitChunks: {
+      cacheGroups: {
+        vendor: {
+          test: /[\\/]node_modules[\\/]/,
+          name: 'vendors',
+          chunks: 'all',
+        },
+      },
+    },
+  },
+
+```
