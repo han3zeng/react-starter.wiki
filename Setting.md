@@ -48,3 +48,16 @@ optimization: {
   },
 
 ```
+
+## Tree Shaking
+* dev mode: 
+  * webpack.config -> usedExports: true
+    * It just mark those unused export files in bundle but webpack do not prune the code
+
+* production mode:
+   * mode: production
+      * prune unused export code
+   * package.json -> sideEffects: false
+      * indicates some files have sideEffects (ex: css file)
+   * optimization.innerGraph: true
+      * /*#__PURE__*/: prune the unused invoked functions
